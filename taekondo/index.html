@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Das United High Performance Team — Schweizer Taekwondo-Spitzensport auf internationalem Niveau.">
+  <title>Swiss UHP Team — United High Performance</title>
+  
+  <!-- Modern Font: Outfit (Sporty, Clean, Premium) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION (Glassmorphic & Sticky)
+       ========================================== -->
+  <header>
+    <nav class="nav-container">
+      <!-- Logo Link -->
+      <a href="#" class="nav-logo">
+        <svg class="uhp-logo-mini" viewBox="0 0 320 120" width="150" height="56" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(10, 10)">
+            <path d="M 40,25 C 45,20 50,15 48,10 C 45,5 35,5 30,12 C 25,18 20,25 22,30 C 23,32 25,32 28,30 Z" fill="#D60032" />
+            <path d="M 28,30 C 28,30 35,35 35,45 C 35,55 30,65 25,75 C 22,80 18,85 10,90 C 8,92 10,95 12,95 C 20,93 30,85 36,75 C 42,65 48,50 48,42 C 48,38 42,32 38,30 Z" fill="#D60032" />
+            <path d="M 40,42 L 85,25 C 90,23 95,25 93,30 C 90,35 80,45 70,50 L 52,52 Z" fill="#D60032" />
+            <path d="M 32,48 C 32,48 25,50 20,52 C 15,54 10,55 8,50 C 6,45 12,40 18,40 Z" fill="#D60032" />
+            <path d="M 40,40 C 40,40 45,45 50,42 C 55,40 60,35 62,38 C 64,40 58,45 52,48 Z" fill="#D60032" />
+            <rect x="33" y="38" width="4" height="12" fill="#FFFFFF" transform="rotate(15, 35, 44)" />
+            <rect x="29" y="42" width="12" height="4" fill="#FFFFFF" transform="rotate(15, 35, 44)" />
+          </g>
+          <text x="120" y="45" font-family="'Outfit', sans-serif" font-size="24" font-weight="400" fill="#0B0B0C" letter-spacing="1">SWISS</text>
+          <text x="120" y="78" font-family="'Outfit', sans-serif" font-size="34" font-weight="900" fill="#D60032" letter-spacing="0.5">UHP TEAM</text>
+          <text x="120" y="100" font-family="'Outfit', sans-serif" font-size="14" font-weight="600" font-style="italic" fill="#52525B" letter-spacing="1">Taekwondo For All</text>
+        </svg>
+        <!-- Standard Image fallback (hidden by default if using SVG logo, but styling can support both) -->
+        <img src="logo.png" alt="Swiss UHP Team Logo" class="hidden-logo-img">
+      </a>
+
+      <!-- Right menu items -->
+      <div class="nav-right">
+        <!-- Language selector with modern SVG globe icon -->
+        <a href="#" class="nav-lang">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span>Deutsch</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION (Bold & Impactful)
+         ========================================== -->
+    <section class="hero-section">
+      <div class="container grid-2-col">
+        <div class="hero-content">
+          <p class="eyebrow">SWISS TAEKWONDO REFUGEE TEAM</p>
+          <h1>United High Performance Team</h1>
+          <p class="hero-sub">Chancen durch Sport. Würde durch Wettkampf. Ein Team, das Grenzen überwindet.</p>
+          <a href="#" class="btn-primary">Team unterstützen</a>
+        </div>
+        <div class="hero-image-container">
+          <img src="hero.jpg" alt="Taekwondo Kämpfer beim Wettkampf" class="hero-img">
+          <div class="hero-img-fallback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: AUSGANGSLAGE & ZIEL (Asymmetric Layout)
+         ========================================== -->
+    <section class="section-ausgangslage-ziel">
+      <div class="container">
+        
+        <!-- 1. Ausgangslage Row -->
+        <div class="grid-2-col ausgangslage-row">
+          <div class="col-left heading-block">
+            <p class="eyebrow">AUSGANGSLAGE</p>
+            <h2>Starke Athlet:innen. <br>Schwache Strukturen.</h2>
+          </div>
+          <div class="col-right text-block">
+            <p class="lead-text">
+              <em>
+                Swiss Taekwondo fördert zahlreiche internationale
+                Spitzensportler:innen, darunter Flüchtlinge, Menschen
+                mit Migrationshintergrund, die entscheidend zum
+                Leistungsniveau des nationalen Trainingsbetriebs
+                beitragen. Für sie fehlt bisher eine klare
+                Unterstützungsstruktur.
+              </em>
+            </p>
+            <p class="desc-text">
+              Das Hochleistungssystem von Swiss Taekwondo der HUB
+              richtet sich primär an Schweizer Nationalkader-
+              Athlet:innen. Gleichzeitig trainieren im selben Umfeld
+              zahlreiche internationale Athlet:innen als
+              Trainingspartner:innen, Coaches und Leistungsträger. Ihre
+              Unterstützung erfolgte bisher informell – ein Zustand, der
+              weder fair noch nachhaltig ist.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2. Ziel Row -->
+        <div class="grid-2-col ziel-row">
+          <div class="col-left text-block">
+            <p class="lead-text">
+              <em>
+                Das United High Performance Team schafft einen
+                klaren, leistungsorientierten Rahmen für internationale
+                und geflüchtete Athlet:innen als integrierter
+                Bestandteil des Schweizer Spitzensportsystems im
+                Taekwondo.
+              </em>
+            </p>
+            <p class="desc-text">
+              Das UHP Team ist keine zweite Nationalmannschaft. Es ist
+              eine strukturierte Erweiterung des bestehenden HUB-
+              Modells. Ziel ist es, allen Athlet:innen, die zum
+              Hochleistungssystem beitragen, einen fairen, transparenten
+              und nachhaltigen Entwicklungsrahmen zu bieten.
+              Nationalität trennt hier nicht – gemeinsame Leistungskultur
+              verbindet.
+            </p>
+            
+            <!-- UHP Schafft Infobox -->
+            <div class="uhp-box">
+              <h3>Das UHP Team schafft:</h3>
+              <ul class="uhp-list">
+                <li><strong>Eine transparente, leistungsbasierte Aufnahme- und Entwicklungsstruktur</strong></li>
+                <li><strong>Individualisierte Unterstützung, die den spezifischen Bedürfnissen aller Athlet:innen Rechnung trägt</strong></li>
+                <li><strong>Eine Integration ins bestehende System statt eines Parallelbetriebs</strong></li>
+                <li><strong>Eine klare Perspektive für Athlet:innen mit olympischen Ambitionen, wo die Berechtigung besteht</strong></li>
+              </ul>
+              <p class="uhp-box-footer">
+                <strong>
+                  Das Ziel ist nicht Separation, sondern Stärkung:
+                  Ein Hochleistungssystem, das alle Athlet:innen
+                  einschliesst, die es tragen.
+                </strong>
+              </p>
+            </div>
+          </div>
+          
+          <div class="col-right heading-block">
+            <p class="eyebrow">ZIEL</p>
+            <h2>Ein Team. <br>Ohne Wenn und Aber.</h2>
+            
+            <!-- ONE TEAM Fist Graphic Badge (SVG fallback for missing image) -->
+            <div class="one-team-badge-container">
+              <svg class="one-team-svg" viewBox="0 0 200 200" width="180" height="180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Distressed circle ring -->
+                <circle cx="100" cy="100" r="77" fill="none" stroke="#25426c" stroke-dasharray="8 5" stroke-width="2.5" opacity="0.6"/>
+                <circle cx="100" cy="100" r="72" fill="none" stroke="#25426c" stroke-width="3" />
+                
+                <!-- Text path for "ONE TEAM" circular text -->
+                <path id="text-path-circle" d="M 100 100 m -58 0 a 58 58 0 1 1 116 0 a 58 58 0 1 1 -116 0" fill="none" stroke="none" />
+                <text font-family="'Outfit', sans-serif" font-size="14.5" font-weight="900" fill="#25426c" letter-spacing="3">
+                  <textPath href="#text-path-circle" startOffset="0%">• ONE TEAM • ONE TEAM • ONE TEAM </textPath>
+                </text>
+                
+                <!-- Fist silhouette graphic -->
+                <g fill="none" stroke="#25426c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(10, 0)">
+                  <path d="M 80,140 L 80,120" />
+                  <path d="M 100,140 L 100,120" />
+                  <!-- Fingers -->
+                  <path d="M 64,90 C 64,80 74,80 74,90 L 74,110" />
+                  <path d="M 74,87 C 74,77 84,77 84,87 L 84,110" />
+                  <path d="M 84,87 C 84,77 94,77 94,87 L 94,110" />
+                  <path d="M 94,90 C 94,82 104,82 104,90 L 104,110" />
+                  <!-- Thumb -->
+                  <path d="M 112,105 C 112,113 95,117 80,115 C 70,113 62,105 62,95 C 62,93 63,90 64,90" />
+                  <!-- Base palm line -->
+                  <path d="M 64,110 L 104,110" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: ETHIK & GRUNDSÄTZE
+         ========================================== -->
+    <section class="section-ethik">
+      <div class="container grid-2-col">
+        <div class="col-left text-block">
+          <p class="eyebrow-accent">ETHIK</p>
+          <h2>Leistung und Verantwortung. <br>Kein Widerspruch.</h2>
+          <p class="lead-text">
+            <em>
+              Swiss Taekwondo bekennt sich zu einer klaren
+              Haltung: Wer im System trainiert, soll fair behandelt
+              werden, unabhängig vom Pass oder der Herkunft. Das
+              UHP Team ist Ausdruck dieser Überzeugung.
+            </em>
+          </p>
+          <p class="desc-text">
+            Sportliche Exzellenz und soziale Verantwortung sind keine
+            Gegensätze. Für Swiss Taekwondo gehören sie untrennbar
+            zusammen. Das UHP Team setzt diese Überzeugung in eine
+            konkrete, faire und strukturierte Praxis um und stärkt damit
+            das Fundament des gesamten Hochleistungssystems.
+          </p>
+        </div>
+        
+        <div class="col-right">
+          <!-- Die Grundsätze Box -->
+          <div class="box-grundsaetze">
+            <h3>Die Grundsätze:</h3>
+            <ul class="check-list">
+              <li>Ein System, eine Kultur — keine Zweiklassengesellschaft</li>
+              <li>Leistungsbasierte Aufnahme</li>
+              <li>Transparente Finanzierungstrennung</li>
+              <li>Individualisierte Unterstützung</li>
+            </ul>
+            <p class="quote-text-small">
+              <em>
+                Swiss Taekwondo ist überzeugt, dass
+                Spitzenleistung und soziale Integrität einander
+                nicht ausschliessen, sondern sich gegenseitig
+                stärken. Das UHP Team ist der Beweis dafür.
+              </em>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: BENEFITS ATHLETEN & CARDS
+         ========================================== -->
+    <section class="section-benefits-athleten">
+      <div class="container">
+        
+        <!-- Text intro row -->
+        <div class="grid-2-col intro-row">
+          <div class="col-left heading-block">
+            <p class="eyebrow">BENEFITS | FÜR ATHLET:INNEN</p>
+            <h2>Für Athlet:innen: <br>Endlich ein fairer Rahmen.</h2>
+          </div>
+          <div class="col-right text-block">
+            <p class="lead-text">
+              <em>
+                <strong>
+                  Geflüchtete und internationale Athlet:innen im Swiss
+                  Taekwondo System erhalten durch das UHP Team
+                  erstmals strukturierten Zugang zu Training,
+                  Wettkampf, medizinischer Betreuung und finanzieller
+                  Unterstützung.
+                </strong>
+              </em>
+            </p>
+            <p class="desc-text">
+              Das UHP Team bietet international und geflüchteten
+              Athlet:innen, was bisher fehlte: Planungssicherheit,
+              professionelle Unterstützung und eine klare sportliche
+              Entwicklungsperspektive. Statt ad-hoc-Lösungen gibt es
+              jetzt einen verlässlichen, sicheren und transparenten
+              Rahmen, der ihren Beitrag anerkennt und ihnen ermöglicht,
+              ihr volles Potenzial zu entfalten.
+            </p>
+          </div>
+        </div>
+        <!-- Quote Box Row positioned on the right -->
+        <div class="quote-row">
+          <div class="quote-card-box">
+            <blockquote>
+              Das UHP Team gibt Athlet:innen das, was
+              Spitzenathlet:innen brauchen: einen Rahmen, der ihnen
+              erlaubt, sich auf das Wesentliche zu konzentrieren: die
+              Leistung.
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: NEWSLETTER & ENGAGEMENT (Red Section)
+         ========================================== -->
+    <section class="section-newsletter">
+      <div class="container">
+        
+        <!-- Header row -->
+        <div class="grid-2-col newsletter-header">
+          <div class="col-left text-block">
+            <p class="lead-text">
+              <em>
+                <strong>
+                  Das UHP Team braucht Unterstützung &ndash; sportlich,
+                  finanziell und menschlich. Melde dich für unseren
+                  Newsletter an und sei Teil der Lösung.
+                </strong>
+              </em>
+            </p>
+            <p class="desc-text">
+              Das United High Performance Team ist ein lebendiges
+              Projekt, und es lebt von Menschen, die hinter seiner Idee
+              stehen. Ob als Sponsor, Partner, Unterstützer oder einfach
+              als Interessierter: Deine Stimme und dein Engagement
+              zählen. Melde dich für unseren Newsletter an und erfahre als
+              Erster, wie das UHP Team wächst.
+            </p>
+          </div>
+          
+          <div class="col-right heading-block">
+            <p class="eyebrow-light">NEWSLETTER &amp; ENGAGEMENT</p>
+            <h2>Bleib dabei. <br>Sei der Unterschied.</h2>
+          </div>
+        </div>
+
+        <!-- 3 Dark Cards Row -->
+        <div class="newsletter-cards-grid">
+          <!-- Card 1: Weitersagen -->
+          <div class="action-card weitersagen-card">
+            <h3>Weitersagen</h3>
+            <p>Teile das Projekt in deinem Netzwerk. Jede Stimme hilft, das UHP Team bekannter zu machen.</p>
+            
+            <div class="social-links-wrapper">
+              <div class="social-links">
+                <!-- Instagram SVG -->
+                <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </a>
+                
+                <!-- Facebook SVG -->
+                <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                </a>
+              </div>
+              
+              <!-- Playful white pointing arrow SVG -->
+              <svg class="hand-drawn-arrow" viewBox="0 0 100 50" width="70" height="35" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 80,10 Q 50,5 25,25 Q 15,35 12,42" />
+                <path d="M 23,38 L 12,42 L 8,28" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Card 2: Partner & Sponsor -->
+          <div class="action-card sponsor-card">
+            <h3>Partner &amp; Sponsor werden</h3>
+            <p>Das UHP Team sucht engagierte Unternehmen, Stiftungen und Einzelpersonen, die seinen Aufbau aktiv mitgestalten.</p>
+            <a href="mailto:info@uhpteam.ch" class="btn-secondary">Mail an das UHP Team</a>
+            <small>Nehmen Sie mit uns Kontakt auf. Wir freuen uns über Ihr Interesse.</small>
+          </div>
+
+          <!-- Card 3: Newsletter abonnieren -->
+          <div class="action-card form-card">
+            <h3>Newsletter abonnieren</h3>
+            <p>Erhalte Updates über Athlet:innen, Projekte, Erfolge und Finanzierungsinitiativen direkt in dein Postfach.</p>
+            
+            <form action="#" method="post" class="card-newsletter-form">
+              <div class="input-group">
+                <label for="newsletter-email" class="sr-only">Ihre E-Mail-Adresse</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="Ihre E-Mail-Adresse" required>
+              </div>
+              
+              <button type="submit" class="btn-secondary btn-submit-sm">Anmelden</button>
+              
+              <div class="checkbox-group">
+                <input type="checkbox" id="datenschutz-nl" name="datenschutz" required>
+                <label for="datenschutz-nl">Ich stimme dem Datenschutz zu (Kein Spam &ndash; jederzeit abmeldbar).</label>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: BENEFITS FÜR DIE SCHWEIZ
+         ========================================== -->
+    <section class="section-benefits-schweiz">
+      <div class="container grid-2-col">
+        <div class="col-left text-block">
+          <p class="lead-text">
+            <em>
+              <strong>
+                Das UHP Team stärkt den gesamten Schweizer
+                Taekwondo &ndash; sportlich, ethisch und ganzheitlich. Die
+                Schweiz positioniert sich als Vorbild für inklusiven
+                Spitzensport.
+              </strong>
+            </em>
+          </p>
+          <p class="desc-text">
+            Starke Trainingspartner:innen machen Schweizer
+            Athlet:innen besser. Das UHP Team sichert den Zugang zu
+            internationalem Niveau im täglichen Trainingsbetrieb,
+            steigert die Gesamtqualität des Schweizer
+            Hochleistungssystems und stärkt das Ansehen von Swiss
+            Taekwondo auf nationaler und internationaler Ebene.
+          </p>
+        </div>
+        
+        <div class="col-right heading-block">
+          <p class="eyebrow">BENEFITS | FÜR DIE SCHWEIZ</p>
+          <h2>Für die Schweiz: <br>Stärker durch Vielfalt und Erfahrung.</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: PARTNER & TRÄGER (Red band)
+         ========================================== -->
+    <section class="section-partners">
+      <div class="container">
+        <p class="eyebrow-light">INITIIERT &amp; GETRAGEN VON</p>
+        <h2>Unsere Partner &amp; Träger</h2>
+        
+        <div class="partners-grid">
+          <!-- Partner 1 -->
+          <div class="partner-card">
+            <div class="partner-logo-wrapper">
+              <img src="logo-taekwondo-bern.png" alt="Taekwondo Bern Logo" class="partner-logo-img">
+              <div class="partner-logo-fallback">TK Bern</div>
+            </div>
+            <div class="partner-content">
+              <a href="https://www.taekwondobern.ch" target="_blank" rel="noopener" class="partner-link">taekwondobern.ch</a>
+              <h3>Leistungszentrum Bern</h3>
+              <p>Initiator &amp; Leistungszentrum Taekwondo Schweiz</p>
+            </div>
+          </div>
+
+          <!-- Partner 2 -->
+          <div class="partner-card">
+            <div class="partner-logo-wrapper">
+              <img src="logo-coubertin-dunant.png" alt="Coubertin meets Dunant Logo" class="partner-logo-img">
+              <div class="partner-logo-fallback">C meets D</div>
+            </div>
+            <div class="partner-content">
+              <a href="https://www.coubertin-meets-dunant.ch" target="_blank" rel="noopener" class="partner-link">coubertin-meets-dunant.ch</a>
+              <h3>Coubertin meets Dunant</h3>
+              <p>Partner &amp; Stiftung im Bereich der Sportförderung</p>
+            </div>
+          </div>
+
+          <!-- Partner 3 -->
+          <div class="partner-card">
+            <div class="partner-logo-wrapper">
+              <img src="logo-swiss-taekwondo.png" alt="Swiss Taekwondo Logo" class="partner-logo-img">
+              <div class="partner-logo-fallback">Swiss TKD</div>
+            </div>
+            <div class="partner-content">
+              <a href="https://www.taekwondo.ch" target="_blank" rel="noopener" class="partner-link">taekwondo.ch</a>
+              <h3>Swiss Taekwondo</h3>
+              <p>Träger &amp; Nationaler Verband</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT FORM & FOOTER WRAPPER (Dark Section)
+         ========================================== -->
+    <div class="contact-footer-wrapper">
+      <!-- Contact Form Section -->
+      <section class="section-contact">
+        <div class="container grid-2-col">
+          
+          <!-- Left box: Swiss UHP Team Logo box -->
+          <div class="col-left contact-brand-box">
+            <div class="brand-card">
+              <svg class="uhp-logo-large" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(10, 10)">
+                  <path d="M 40,25 C 45,20 50,15 48,10 C 45,5 35,5 30,12 C 25,18 20,25 22,30 C 23,32 25,32 28,30 Z" fill="#D60032" />
+                  <path d="M 28,30 C 28,30 35,35 35,45 C 35,55 30,65 25,75 C 22,80 18,85 10,90 C 8,92 10,95 12,95 C 20,93 30,85 36,75 C 42,65 48,50 48,42 C 48,38 42,32 38,30 Z" fill="#D60032" />
+                  <path d="M 40,42 L 85,25 C 90,23 95,25 93,30 C 90,35 80,45 70,50 L 52,52 Z" fill="#D60032" />
+                  <path d="M 32,48 C 32,48 25,50 20,52 C 15,54 10,55 8,50 C 6,45 12,40 18,40 Z" fill="#D60032" />
+                  <path d="M 40,40 C 40,40 45,45 50,42 C 55,40 60,35 62,38 C 64,40 58,45 52,48 Z" fill="#D60032" />
+                  <rect x="33" y="38" width="4" height="12" fill="#FFFFFF" transform="rotate(15, 35, 44)" />
+                  <rect x="29" y="42" width="12" height="4" fill="#FFFFFF" transform="rotate(15, 35, 44)" />
+                </g>
+                <text x="120" y="45" font-family="'Outfit', sans-serif" font-size="24" font-weight="400" fill="#0B0B0C" letter-spacing="1">SWISS</text>
+                <text x="120" y="78" font-family="'Outfit', sans-serif" font-size="34" font-weight="900" fill="#D60032" letter-spacing="0.5">UHP TEAM</text>
+                <text x="120" y="100" font-family="'Outfit', sans-serif" font-size="14" font-weight="600" font-style="italic" fill="#52525B" letter-spacing="1">Taekwondo For All</text>
+              </svg>
+              <!-- Hidden fallback img -->
+              <img src="logo.png" alt="Swiss UHP Team Logo" class="hidden-logo-img">
+              <p class="brand-tagline">Eine Initiative des Taekwondo Bern</p>
+            </div>
+          </div>
+
+          <!-- Right box: Contact Form -->
+          <div class="col-right contact-form-container">
+            <form action="#" method="post" class="contact-form">
+              <div class="form-row-2-col">
+                <div class="form-group">
+                  <label for="vorname">Vorname *</label>
+                  <input type="text" id="vorname" name="vorname" placeholder="Max" required>
+                </div>
+                <div class="form-group">
+                  <label for="nachname">Nachname *</label>
+                  <input type="text" id="nachname" name="nachname" placeholder="Muster" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="organisation">Organisation (optional)</label>
+                <input type="text" id="organisation" name="organisation" placeholder="z.B. Swiss Taekwondo">
+              </div>
+
+              <div class="form-group">
+                <label for="kontakt-email">E-Mail-Adresse *</label>
+                <input type="email" id="kontakt-email" name="email" placeholder="max.muster@mail.ch" required>
+              </div>
+
+              <div class="form-group">
+                <label for="nachricht">Ihre Nachricht *</label>
+                <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ich interessiere mich für das UHP Team und möchte..." required></textarea>
+              </div>
+
+              <div class="form-checkboxes">
+                <div class="checkbox-group">
+                  <input type="checkbox" id="datenschutz-kontakt" name="datenschutz" required>
+                  <label for="datenschutz-kontakt">Ich stimme der Datenschutzrichtlinie zu. *</label>
+                </div>
+                <div class="checkbox-group">
+                  <input type="checkbox" id="newsletter-kontakt" name="newsletter">
+                  <label for="newsletter-kontakt">Ich möchte den Newsletter abonnieren (kein Spam).</label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary form-submit-btn">Nachricht senden</button>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Scroll Up Button -->
+      <a href="#" class="scroll-up-btn" aria-label="Nach oben scrollen">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="19" x2="12" y2="5" />
+          <polyline points="5 12 12 5 19 12" />
+        </svg>
+      </a>
+
+      <!-- Footer Section -->
+      <footer>
+        <div class="container footer-container">
+          <div class="footer-links">
+            <a href="#">Datenschutz</a>
+            <a href="#">Impressum</a>
+            <a href="#">AGB</a>
+          </div>
+          
+          <p class="copyright">&copy; 2026 Swiss Taekwondo Refugee Team</p>
+          
+          <p class="credits">
+            Umgesetzt mit Sportgeist &amp; Leidenschaft durch die SBW<br>
+            Mediamatik Sport, St. Gallen
+          </p>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Smooth scrolling to top
+    document.querySelector('.scroll-up-btn').addEventListener('click', function(e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Hide broken images to let fallbacks show cleanly
+    document.querySelectorAll('img').forEach(function(img) {
+      // If image is already broken when script runs
+      if (img.naturalWidth === 0) {
+        img.style.display = 'none';
+      }
+      // Or if it fails to load later
+      img.addEventListener('error', function() {
+        img.style.display = 'none';
+      });
+    });
+  </script>
+</body>
+</html>
